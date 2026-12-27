@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reel-style-analyzer"
+version = "0.1.0"
+description = "Measure a short video's editing style: cuts, hook window, pacing, loudness."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Wesam Shammaa" }]
+keywords = ["video", "ffmpeg", "shorts", "reels", "editing", "analysis"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+reel-style-analyzer = "reel_style_analyzer.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Wesam505/reel-style-analyzer"
+Issues = "https://github.com/Wesam505/reel-style-analyzer/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
